@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../apna college prac"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "apna college prac"
+	}
+}

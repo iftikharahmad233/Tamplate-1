@@ -1,0 +1,303 @@
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+:root {
+  --main_color: #fff;
+  --secondary_color: #000;
+}
+body {
+  background-color: var(--main_color);
+}
+a {
+  text-decoration: none;
+}
+
+
+
+
+.navbor{
+  height: 60px;
+  background-color: #fff;
+  color: black;
+  display: flex;
+  align-items: center;
+  position: ;
+  
+  
+  
+}
+.navbor a{
+  color: black;
+  /* margin-right: 20px; */
+  /* padding-left: 400px;
+   */
+   padding-right: 20px;
+  
+}
+.name{
+  padding-left: 10px;
+}
+.name h5{
+  font-size: 20px;
+}
+.name h5:hover{
+  border: 2px solid white;
+  
+  background:rgb(225, 220, 220);
+}
+.link{
+  padding-left: 1150px;
+}
+.link a:hover{
+  border: 2px solid white;
+  
+  background:rgb(225, 220, 220);
+}
+
+.main-img{
+  background-image: url(../architect.jpg);
+  height: 700px;
+  /* text-align: center; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.main-img h2{
+  display: flex;
+  font-size: 40px;
+  color: white;
+  height: 65px;
+  width: 80px;
+  background-color: #333232;
+  
+  
+}
+.main-img h2 p{
+   
+}
+.project{
+  height: 140px;
+  
+  font-size: 30px;
+  padding-left: 20px;
+  display: flex;
+  align-items: center;
+
+}
+
+.house{
+  padding-left: 20px;
+  margin-left: 10px;
+  padding-inline: 10px;
+  
+ 
+}
+
+.house .four-img{
+  display: flex;
+  padding-bottom: 10px;
+  gap: 10px;
+  
+
+  
+  
+  
+}
+.house .sec-four-img{
+  display: flex;
+   gap: 10px;
+   
+}
+
+.house img{
+  height: 250px;
+  width: 360px;
+  padding-left: 20px;
+  padding-top: 20px;
+   
+}
+
+.house .img3{
+  background-image: url(../summer.jpg);
+  height: 250px;
+  width: 350px;
+  display: flex;
+}
+
+.house  h4{
+  height: 40px;
+  width: 150px;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  border-radius: 2px;
+}
+
+
+
+.house .img4{
+  background-image: url(../brick.jpg);
+  height: 250px;
+  width: 350px;
+  
+}
+
+.house .img5{
+  background-image: url(../reno.jpg);
+  height: 250px;
+  width: 350px;
+  
+}
+
+.house .img6{
+  background-image: url(../barn.jpg);
+  height: 250px;
+  width: 350px;
+
+}
+
+.house .img7{
+  background-image: url(../summ2.jpg);
+  height: 250px;
+  width: 350px;
+  
+}
+
+.house .img8{
+  background-image: url(../brick2.jpg);
+  height: 250px;
+  width: 350px;
+  
+}
+
+
+.house .img9{
+  background-image: url(../reno2.jpg);
+  height: 250px;
+  width: 350px;
+  
+}
+
+
+.house .img10{
+  background-image: url(../barn2.jpg);
+  height: 250px;
+  width: 350px;
+  
+}
+
+
+
+
+
+.about{
+  padding-left: 30px;
+}
+h2{
+  font-size: 25px;
+  line-height: 70px;
+  
+}
+.detail {
+  height: 550px;
+  
+  display: flex;
+  padding-left: 25px;
+  margin-left: 20px;
+  padding-right: 20px;
+  padding-top: 36px;
+  line-height: 30px;
+  
+  
+}
+.detail img{
+  height: 200px;
+  width: 350px;
+  margin-right: 15px;
+  padding-left: 16px; 
+  gap: 20px;
+  
+  
+  
+}
+
+.joh{
+  height: 420px;
+ 
+  width: 350px;
+  
+
+}
+.jane{
+  height: 420px;
+ 
+  width: 350px;
+
+}
+.mike{
+  height: 420px;
+  
+  width: 350px;
+
+}
+.dan{
+  height: 420px;
+  
+  width: 350px;
+ 
+
+}
+h1{
+  font-size: 25px;
+  padding-top: 20px;
+  
+}
+h3{
+  color: rgb(63, 65, 67);
+  padding-top: 20px;
+}
+button{
+width: 320px;
+}
+button:hover{
+  background-color: rgb(181, 176, 176);
+}
+
+.contact{
+  padding-left: 20px;
+  display: block;
+  line-height: 80px;
+}
+input{
+  width: 1400px;
+  height: 50px;
+  padding-top: 10px;
+}
+
+.btn{
+  height: 40px;
+  width: 150px;
+  background-color: black;
+  color: #fff;
+  padding-top: 10px;
+}
+
+.map{
+  padding-left: 10px;
+}
+footer{
+  height: 120px;
+  background-color: #000;
+  color: #fff;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+footer a{
+  color: #fff;
+}

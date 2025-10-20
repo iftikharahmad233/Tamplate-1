@@ -1,0 +1,184 @@
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+:root {
+  --main_color: #fff;
+  --secondary_color: #000;
+}
+body {
+  background-color: var(--main_color);
+  
+}
+a {
+  text-decoration: none;
+}
+
+
+/* .img-bg{
+  background-image:url("../rocks.jpg");
+  height: 100vh;
+} */
+
+
+.img1{
+  background-image: url(../photographer.jpg);
+  background-size: cover;
+  color: #fff;
+  height: 550px;
+  width: 100%;
+  text-align: center;
+  padding-top: 200px;
+  font-size: 30px;
+  padding-left: 580px;
+  
+}
+
+.text{
+  height: 150px;
+  width: 250px;
+  border: 2px solid white;
+  padding-top: 25px;
+  
+
+  
+}
+
+.navbor{
+  height: 40px;
+  width: 250px;
+  background-color: rgb(244, 241, 238);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-left: 600px;
+  margin-top: -20px;
+  border-radius: 5px;
+}
+
+.navbor a:hover{
+  background-color: rgb(142, 137, 130);
+}
+
+.navbor a{
+  color: #000;
+}
+
+
+.header-img{
+  
+  padding-left: 250px;
+  padding-top: 10px;
+  
+ 
+
+    
+
+}
+.one{
+  background-image:url("../ocan.jpg");
+  
+  height: 500px;
+  width: 1000px;
+   margin-bottom: 10px;
+  
+
+}
+
+.two{
+  background-image:url("../ocan2.jpg");
+  height: 500px;
+  width: 1000px;
+   margin-bottom: 10px;
+
+}
+
+.three{
+  background-image:url("../ocan3.jpg");
+  height: 500px;
+  width: 1000px;
+   margin-bottom: 10px;
+
+}
+
+.four{
+  background-image:url("../ocan4.jpg");
+  height: 500px;
+  width: 1000px;
+   margin-bottom: 10px;
+
+}
+
+.five{
+  background-image:url("../ocan5.jpg");
+  height: 500px;
+  width: 1000px;
+
+}
+
+
+footer{
+  height: 530px;
+  width: 1000px;
+  margin-top: 20px;
+  background-color:rgb(219, 223, 226);
+  margin-left: 250px;
+  padding-left: 20px;
+}
+
+
+footer p{
+  padding-top: 20px;
+  font-size: 18px;
+}
+
+footer h3{
+  text-align: center;
+  padding-top: 50px;
+  font-size: 20px;
+}
+footer a{
+  color:black;
+  text-decoration:underline;
+}
+
+input{
+  height: 35px;
+  width: 900px;
+  
+  padding-top: 10px;
+  line-height: 20px;
+  
+  
+  
+}
+
+form{
+  
+}
+
+button{
+  height: 40px;
+  width: 900px;
+  color: #000;
+  background-color: rgb(122, 120, 120);
+}
+
+
+button:hover{
+  background-color: white;
+}
+
+
+/* @media only screen and (max-width: 900px){
+
+  
+
+
+.main{
+  flex-wrap: wrap;
+
+}
+} */

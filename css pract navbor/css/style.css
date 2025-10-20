@@ -1,0 +1,69 @@
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  color: white;
+}
+:root {
+  --main_color: #fff;
+  --secondary_color: #000;
+}
+body {
+  background-color: var(--main_color);
+  color: white;
+}
+a {
+  text-decoration: none;
+}
+
+#navbor{
+  background-color: #000;
+  height: 45px;
+  font-size: 25px;
+}
+#logo,button{
+  color: darkorange;
+}
+
+a{
+  margin-right: 150px;
+}
+.content1{
+  height: 100px;
+  width: 100px;
+  background-color:coral;
+  display: inline-block;
+  
+}
+.content{
+  height: 600px;
+}
+footer{
+  background-color:cornsilk;
+  color:#000;
+  height: 100px;
+  text-align: center;
+}
+
+
+.ist{
+  height: 300px;
+  width: 300px;
+  background-color:blanchedalmond;
+  font-size: 30px;
+  color: #000;
+}
+
+.second{
+  height: 50px;
+  width: 50%;
+  background-color:burlywood;
+  margin-left: 10%;
+  font-size: 0.5em;
+  color: #000;
+}
+
+p{
+  color: black;
+}
+
+

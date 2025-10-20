@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In / Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .transition-transform {
+      transition: transform 0.6s ease-in-out;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+  <div class="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+    
+    <!-- Sign In Panel -->
+    <div id="signInPanel" class="w-full md:w-1/2 p-8 flex flex-col justify-center transition-transform">
+      <h2 class="text-2xl font-bold text-gray-800 mb-4">Sign In</h2>
+      <form class="space-y-4">
+        <input type="email" placeholder="Email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <input type="password" placeholder="Password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <a href="#" class="block text-sm text-purple-500 hover:underline">Forgot Your Password?</a>
+        <button class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700">Sign In</button>
+      </form>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="hidden md:block md:w-1/2 bg-gradient-to-r from-purple-500 to-purple-700 text-white flex flex-col justify-center items-center p-8">
+      <h2 class="text-3xl font-bold mb-4">Hello, Friend!</h2>
+      <p class="text-center mb-6">Register with your personal details to use all of our site features.</p>
+      <button onclick="showSignUp()" class="bg-white text-purple-700 font-bold px-6 py-2 rounded-lg hover:bg-gray-100">SIGN UP</button>
+    </div>
+  </div>
+
+  <!-- Sign Up Panel -->
+  <div id="signUpPanel" class="hidden relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row mt-6">
+    <div class="hidden md:block md:w-1/2 bg-gradient-to-r from-purple-500 to-purple-700 text-white flex flex-col justify-center items-center p-8">
+      <h2 class="text-3xl font-bold mb-4">Welcome Back!</h2>
+      <p class="text-center mb-6">Enter your personal details to sign in and continue.</p>
+      <button onclick="showSignIn()" class="bg-white text-purple-700 font-bold px-6 py-2 rounded-lg hover:bg-gray-100">SIGN IN</button>
+    </div>
+
+    <div class="w-full md:w-1/2 p-8 flex flex-col justify-center">
+      <h2 class="text-2xl font-bold text-gray-800 mb-4">Create Account</h2>
+      <form class="space-y-4">
+        <input type="text" placeholder="Name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <input type="email" placeholder="Email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <input type="password" placeholder="Password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <button class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function showSignUp() {
+      document.getElementById('signInPanel').parentElement.style.display = "none";
+      document.getElementById('signUpPanel').classList.remove('hidden');
+    }
+    function showSignIn() {
+      document.getElementById('signUpPanel').style.display = "none";
+      document.getElementById('signInPanel').parentElement.style.display = "flex";
+    }
+  </script>
+</body>
+</html>
